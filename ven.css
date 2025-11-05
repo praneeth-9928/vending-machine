@@ -1,0 +1,90 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #74ebd5, #acb6e5);
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  display: flex;
+  
+}
+
+.vending-machine {
+  background: white;
+  width: 350px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.products {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+  padding: 50px;
+  font-size: 20px;
+
+}
+
+.product {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f3f3f3;
+  padding: 17px;
+  border-radius: 10px;
+}
+
+.product button {
+  padding: 9px 10px;
+  border: none;
+  border-radius: 5px;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.product button:hover {
+  background-color: green;
+}
+
+.cart {
+  margin-top: 20px;
+  background: #f9f9f9;
+  padding: 19px;
+  border-radius: 10px;
+  font-size: 35px;
+}
+
+#checkout {
+    border-radius: 25px;
+    margin: 30px 100px;
+  padding:15px;
+  background: #28a745;
+}
+
+#checkout:hover {
+  background: red;
+}
+img{
+    height: 85px;
+    width: 85px;
+}
+.one{
+    display: inline-block;
+}
+.two{
+    padding: 20px;
+}
